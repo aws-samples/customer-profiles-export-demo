@@ -191,6 +191,9 @@ Resources:
       Name: !Join ["", [!Ref Prefix, CPDemo]]
       RetentionPeriodHours: 24
       ShardCount: 1
+      StreamEncryption:
+        EncryptionType: KMS
+        KeyId: alias/aws/kinesis
 
   CPDemoS3Delivery:
     Type: AWS::KinesisFirehose::DeliveryStream
